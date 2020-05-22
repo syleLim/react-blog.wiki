@@ -118,7 +118,7 @@
         <title>My React App</title>
     </head>
     <body>
-        <div id="app"></div>				
+        <div id="root"></div>				
     </body>
     </html>
     ```
@@ -129,7 +129,7 @@
     import ReactDOM from 'react-dom';
     import App from './component/App' //최초의 component 파일 경로
 
-    ReactDOM.render(<App/>, document.getElementById('app'))
+    ReactDOM.render(<App/>, document.getElementById('root'))
     ```
 ---
 
