@@ -154,3 +154,4 @@ export default handleActions({
 ```
 
 ## 결과물
+![result](https://user-images.githubusercontent.com/26323486/82649575-63933880-9c54-11ea-8306-1c641a030587.png)
